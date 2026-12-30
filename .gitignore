@@ -1,0 +1,18 @@
+# confidential settings
+.env
+
+# data and results (they contain locations)
+data/
+output/
+*.csv
+*.gpkg
+*.tif
+*.hgt
+*.vrt
+*.zip
+
+# local environment
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
